@@ -14,7 +14,7 @@ keywords:
     "Necessary tweaks to make fedora better after installation",
     "Fedora post installation maximum productivity guide",
   ]
-lastmod: "2026-06-05T19:48:35+05:00"
+lastmod: "2026-11-26T12:10:01+05:00"
 ---
 
 ## DNF5 Configuration `dnf.conf`
@@ -621,7 +621,7 @@ sudo dnf install neovim imagemagick tealdeer bat lsd yazi tmux fzf ripgrep fd-fi
 - `fzf` A CLI fuzzy finder
 - `ripgrep` A better `grep`
 - `fd-find` A better `find`
-- `seahorse` GNOME encryption keys manager, a keyring manager
+- `seahorse` GNOME GUI encryption keys manager, a keyring manager
 
 ### `diff-so-fancy`
 

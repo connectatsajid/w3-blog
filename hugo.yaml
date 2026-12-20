@@ -63,7 +63,7 @@ params:
         provider: giscus
 
         giscus:
-            repo: abuturabofficial/w3-blog
+            repo: connectatsajid/w3-blog
             repoID: R_kgDONFjljw
             category: General
             categoryID: DIC_kwDONFjlj84ClSb3
@@ -91,7 +91,7 @@ params:
     opengraph:
         twitter:
             # Your Twitter username
-            site: abuturabofcl
+            site: connectatsajid
 
             # Available values: summary, summary_large_image
             card: summary_large_image
@@ -133,19 +133,19 @@ menu:
 
         - identifier: github
           name: GitHub
-          url: https://github.com/abuturabofficial
+          url: https://github.com/connectatsajid
           params:
               icon: brand-github
 
         - identifier: twitter
           name: Twitter/X
-          url: https://x.com/abuturabofcl
+          url: https://x.com/connectatsajid
           params:
               icon: brand-x
 
         - identifier: linkedin
           name: LinkedIn
-          url: https://www.linkedin.com/in/abuturabofficial
+          url: https://www.linkedin.com/in/connectatsajid
           params:
               icon: brand-linkedin
 

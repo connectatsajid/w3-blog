@@ -128,42 +128,49 @@ menu:
         - identifier: wiki
           name: My Notes Wiki
           url: https://wiki.sajidmahmood.com
+          weight: 1
           params:
               icon: book
 
         - identifier: github
           name: GitHub
           url: https://github.com/connectatsajid
+          weight: 3
           params:
               icon: brand-github
 
         - identifier: twitter
           name: Twitter/X
           url: https://x.com/connectatsajid
+          weight: 5
           params:
               icon: brand-x
 
         - identifier: linkedin
           name: LinkedIn
           url: https://www.linkedin.com/in/connectatsajid
+          weight: 4
           params:
               icon: brand-linkedin
 
         - identifier: mastodon
           name: Mastodon
           url: https://mastodon.social/@abuturab
+          weight: 6
           params:
               icon: brand-mastodon
 
         - identifier: email
           name: Email Address
           url: mailto:thesajid@proton.me
+          weight: 2
           params:
               icon: mail
 
         - identifier: rss
           name: RSS Feed
           url: /index.xml
+          weight: 7
           params:
               icon: rss
 

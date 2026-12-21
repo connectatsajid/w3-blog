@@ -65,11 +65,11 @@ The following are my certifications for various technology-related specializatio
 }
 </style>
 
-## Computer Science and Programming
+### Computer Science and Programming
 
 The following are the courses I have taken in this category.
 
-### CS50's Introduction to Programming with Python
+#### CS50's Introduction to Programming with Python
 
 This course is offered by [Harvard University](https://cs50.harvard.edu/python/2022/), with **David J. Malan** as an instructor.
 
@@ -81,7 +81,7 @@ Final Project: [PSX-TRACKER](https://github.com/connectatsajid/psx-tracker)
     <iframe src="/cs-and-programming/cs50p/CS50P_certificate.pdf"></iframe>
 </div>
 
-### Computer Science Theory
+#### Computer Science Theory
 
 [This course](https://www.khanacademy.org/computing/computer-science) is offered on **Khan Academy**.
 
@@ -89,7 +89,7 @@ Final Project: [PSX-TRACKER](https://github.com/connectatsajid/psx-tracker)
 
 [Computer Science Theory Notes](https://wiki.sajidmahmood.com/cs-and-programming/computer-science-theory/) for my notes…
 
-### Google IT Automation with Python Professional Certificate
+#### Google IT Automation with Python Professional Certificate
 
 [This specialization](https://www.coursera.org/professional-certificates/google-it-automation) is offered by **Google Career Certificates** on **Coursera**.
 
@@ -102,7 +102,7 @@ Here are my individual course certificates for this specialization:
 
 </details>
 
-### Python for Everybody Specialization
+#### Python for Everybody Specialization
 
 [This specialization](https://www.coursera.org/specializations/python?) is offered by **University of Michigan** on **Coursera**.
 
@@ -118,11 +118,11 @@ Below are my individual certificates for each of the course in the specializatio
 
 ---
 
-## Information Technology and System Administration
+### Information Technology and System Administration
 
 I have taken following courses in the **IT and SysAdmin** section.
 
-### IT Fundamentals for Cybersecurity Specialization
+#### IT Fundamentals for Cybersecurity Specialization
 
 This [specialization course](https://www.coursera.org/specializations/it-fundamentals-cybersecurity?) is offered by **IBM** on Coursera.
 
@@ -132,7 +132,7 @@ It is also a part of [IBM Cybersecurity Analyst Specialization](#ibm-cybersecuri
     <iframe src="/it-and-sysadmin/ibm-it-fundamentals-for-cybersecurity/IT-Fundamentals-for-Cybersecurity.pdf"></iframe>
 </div>
 
-### Google IT Support Professional Certificate
+#### Google IT Support Professional Certificate
 
 [This specialization](https://www.coursera.org/professional-certificates/google-it-support) course is taught by **Google Education** scholars on Coursera.
 
@@ -153,7 +153,7 @@ Individual Certificates for each of the specialization course are listed below:
 
 </details>
 
-### IBM IT Support Professional Certificate
+#### IBM IT Support Professional Certificate
 
 **IBM** offers [this specialization](https://www.coursera.org/professional-certificates/ibm-technical-support) course on Coursera.
 
@@ -180,11 +180,11 @@ Here are the individual certificates for each of the course in the specializatio
 
 ---
 
-## Cybersecurity and Networks
+### Cybersecurity and Networks
 
 I have taken below courses in this section.
 
-### IBM Cybersecurity Analyst Professional Certificate
+#### IBM Cybersecurity Analyst Professional Certificate
 
 **IBM** offer [this specialization](https://www.coursera.org/professional-certificates/ibm-cybersecurity-analyst) course on Coursera.
 
@@ -208,7 +208,7 @@ Here are individual certificates for each course of this specialization.
 
 </details>
 
-### UOM Cybersecurity Specialization
+#### UOM Cybersecurity Specialization
 
 [This specialization](https://www.coursera.org/specializations/cyber-security) course is offered by **University of Maryland, College Park** on Coursera.
 
@@ -226,11 +226,11 @@ Here are the certificates for the completed courses:
 
 ---
 
-## DevOps and Cloud
+### DevOps and Cloud
 
 I have taken following courses in this section:
 
-### IBM Information Technology (IT) and Cloud Fundamentals Specialization
+#### IBM Information Technology (IT) and Cloud Fundamentals Specialization
 
 [This specialization](https://www.coursera.org/specializations/it-cloud-fundamentals) can be taken independently as well as a part of [IBM IT Support](#ibm-it-support-professional-certificate) specialization.
 
@@ -238,7 +238,7 @@ I have taken following courses in this section:
     <iframe src="/devops-and-cloud/ibm-it-and-cloud-fundamentals/00-Information-Technology-and-Cloud-Fundamentals-Specialization.pdf"></iframe>
 </div>
 
-### IBM DevOps, Cloud, and Agile Foundations Specialization
+#### IBM DevOps, Cloud, and Agile Foundations Specialization
 
 This specialization is [available here](https://www.coursera.org/specializations/devops-cloud-and-agile-foundations) offered by **IBM** on Coursera.
 
@@ -248,7 +248,7 @@ This isn't the separate specialization (though it can be completed as such), rat
     <iframe src="/devops-and-cloud/ibm-devops-and-se/00-DevOps-Cloud-and-Agile-Foundations.pdf"></iframe>
 </div>
 
-### IBM DevOps and Software Engineering Professional Certificate
+#### IBM DevOps and Software Engineering Professional Certificate
 
 [This specialization](https://www.coursera.org/professional-certificates/devops-and-software-engineering) course is offered by **IBM** on Coursera.
 

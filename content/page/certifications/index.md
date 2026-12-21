@@ -1,35 +1,35 @@
 ---
 draft: false
-title: 'My Certifications'
-linkTitle: 'Certifications'
+title: "My Certifications"
+linkTitle: "Certifications"
 aliases:
-    - certification
-    - certificate
-    - certificates
-    - my-certificate
-    - my-certification
-    - certifications
-    - qualification
-    - qualifications
-    - my-qualifications
-    - my-qualification
+  - certification
+  - certificate
+  - certificates
+  - my-certificate
+  - my-certification
+  - certifications
+  - qualification
+  - qualifications
+  - my-qualifications
+  - my-qualification
 imageNameKey:
-date: '2025-01-31T14:39:55+05:00'
+date: "2025-01-31T14:39:55+05:00"
 description:
 author: "AbuTurab"
-image: 'certified-cover.webp'
-tags: 
+image: "certified-cover.webp"
+tags:
 categories:
 keywords: ["My qualifications", "My ceritificate", "certificates"]
 menu:
-    main: 
-        weight: 5
-        params:
-            icon: certificate
+  main:
+    weight: 5
+    params:
+      icon: certificate
 comments: false
 toc: true
 license: false
-lastmod: '2025-02-06T15:31:56+05:00'
+lastmod: "2025-02-06T15:31:56+05:00"
 ---
 
 ## 🎓 **Educational Profiles** 🎓
@@ -69,13 +69,25 @@ The following are my certifications for various technology-related specializatio
 
 The following are the courses I have taken in this category.
 
+### CS50's Introduction to Programming with Python
+
+This course is offered by [Harvard University](https://cs50.harvard.edu/python/2022/), with **David J. Malan** as an instructor.
+
+My Notes: [CS50P](https://wiki.sajidmahmood.com/cs-and-programming/cs50p/)
+
+Final Project: [PSX-TRACKER](https://github.com/connectatsajid/psx-tracker)
+
+<div class="responsive-iframe">
+    <iframe src="/cs-and-programming/cs50p/CS50P_certificate.pdf"></iframe>
+</div>
+
 ### Computer Science Theory
 
 [This course](https://www.khanacademy.org/computing/computer-science) is offered on **Khan Academy**.
 
->[!INFO] Khan Academy offers no certificate of completion.
+> [!INFO] Khan Academy offers no certificate of completion.
 
-[Click Here](https://wiki.sajidmahmood.com/cs-and-programming/computer-science-theory/) for my notes…
+[Computer Science Theory Notes](https://wiki.sajidmahmood.com/cs-and-programming/computer-science-theory/) for my notes…
 
 ### Google IT Automation with Python Professional Certificate
 
@@ -86,7 +98,7 @@ Here are my individual course certificates for this specialization:
 <details>
 <summary>Click Here...</summary>
 
-3. [Introduction to Git and GitHub](/cs-and-programming/Google-IT-Automation-with-Python-Professional-Certificate/introduction-to-git-and-github.pdf)
+1. [Introduction to Git and GitHub](/cs-and-programming/Google-IT-Automation-with-Python-Professional-Certificate/introduction-to-git-and-github.pdf)
 
 </details>
 

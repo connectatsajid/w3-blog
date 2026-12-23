@@ -20,50 +20,80 @@ keywords:
 lastmod: ""
 ---
 
+<!-- markdownlint-disable MD014 -->
+
 In the first part of [GNU Coreutils](/tags/coreutils-series/) series, we have learned in detail about `ls`, `vdir`, and `realpath`.
 
 Today we will learn about few new commands in the GNU Coreutils arsenal.
 
 ## `stat` — Display File and Filesystem Status
 
+To print detailed metadata information for the specified file:
+
+```console
+$ stat <filename>
+```
+
+![`stat` --- metadata information for a file](gnu-core-utils-part2-2.webp)
+
+To show only filesystem info:
+
+```console
+$ stat -f <filename>
+```
+
+The `-f`/`--file-system` command will show file system status instead of file status.
+![`stat` --- showing file system status only](gnu-core-utils-part2-3.webp)
+
 ## `touch` — Create a File or Change File Timestamps
 
 The `touch` command offer ability to create a new file, or change the last modified timestamp for a file without opening it from the CLI.
 
-### Creating a New File
+### Creating an Empty File
 
 To create an empty file:
 
-```sh {linenos=false}
-touch newfile.txt
+```console {linenos=false}
+$ touch newfile.txt
 ```
 
 The above run will create an empty text file named `newfile`.
+
+> [!NOTE]
+> The timestamps will be updated instead, in case, similar named file exists in the directory where the command is run.
 
 ### Change Access Timestamps
 
 To change last access, modify, and change timestamps to the current system time:
 
-```sh {linenos=false}
-touch newfile.txt
+```console {linenos=false}
+$ touch newfile.txt
 ```
 
 It will change the timestamps to the current system time, except creation/birth timestamp.
-![Modified Timestamps](gnu-core-utils-part2-1.webp)
+![`touch` --- showing modified timestamps](gnu-core-utils-part2-1.webp)
 
 If you want to change timestamps, but don't want to create a new file, if the file doesn't exist already:
 
-```sh{linenos=false}
-touch -c nonexistent_file.txt
+```console {linenos=false}
+$ touch -c nonexistent_file.txt
 ```
 
 The `-c`(`--no-create`) command will quietly exit, without creating a nonexistent file. It can be helpful if you misspelled the filename (use your own imagination and comment below if you can think of any other use case).
 
+To change access and modify time to your specified time and date **STRING**:
+
+```console
+$ touch --date=STRING
+  #OR
+$ touch -d STRING
+```
+
+The **STRING** maybe `'15:30 Nov 24, 2004'`, or `YYYY-MM-DD HH:MM:SS` or `next sunday`, or `next month` etc. A STRING may contain items indicating calendar date, time of day, time zone, day of week, relative time, relative date, and numbers. An empty STRING would indicate the beginning of the day.
+
 ## `cp` — Copy Files and Directories
 
 This is the CLI copy tool on Unix-based systems. It copies **SOURCE** to **DESTINATION** or multiple **SOURCES** to a directory.
-
----
 
 ## References
 

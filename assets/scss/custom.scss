@@ -1,3 +1,4 @@
+// Dark and Light theme avatars
 .site-avatar img {
   content: url('/avatar/avatar-light.webp');
 }
@@ -5,3 +6,33 @@
 [data-scheme="dark"] .site-avatar img {
   content: url('/avatar/avatar-dark.webp');
 }
+
+// Add custom color for console codeblocks
+// Light theme
+.article-content .chroma code {
+  &[data-lang="bash"], &[data-lang="console"] {
+    .sh-cmd, .nb     { color: #005cc5; }  // commands
+    .sh-arg, [class^="s"]:not(.sh-cmd, .sh-arg, .sh-flag) { color: #22863a; }  // arguments, strings
+    .sh-flag, .gp    { color: #8250df; }  // flags, prompts
+    .c, .c1, .go     { color: #6e7781; }  // comments, output
+    .nv              { color: #bc4c00; }  // variables
+    .gp              { user-select: none; }
+  }
+}
+
+// Dark theme
+[data-scheme="dark"] .article-content .chroma code {
+  &[data-lang="bash"], &[data-lang="console"] {
+    .sh-cmd, .nb     { color: #79c0ff; }
+    .sh-arg, [class^="s"]:not(.sh-cmd, .sh-arg, .sh-flag) { color: #7ee787; }
+    .sh-flag, .gp    { color: #d2a8ff; }
+    .c, .c1, .go     { color: #8b949e; }
+    .nv              { color: #ffa657; }
+  }
+}
+// Root prompt
+.article-content .chroma code .gp.gp-root { color: #cf222e; font-weight: bold; }
+[data-scheme="dark"] .article-content .chroma code .gp.gp-root { color: #ff7b72; }
+// Flags: separate from the prompt color
+.article-content .chroma code .sh-flag { color: #0e7490 !important; }
+[data-scheme="dark"] .article-content .chroma code .sh-flag { color: #56d4dd !important; }

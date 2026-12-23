@@ -1,0 +1,69 @@
+<!-- Copy console commands without $/# prompts -->
+<script>
+  document.addEventListener('click', (e) => {
+    const btn = e.target.closest('.copyCodeButton');
+    if (!btn) return;
+    const code = btn.closest('.highlight')?.querySelector('code[data-lang="console"]');
+    if (!code) return; // other languages copy as usual
+
+    const commands = [];
+    let continued = false;
+    for (const line of code.textContent.split('\n')) {
+      const prompt = line.match(/^\s*[$#]\s+(.*)/);
+      if (!prompt && !continued) continue; // skip output
+      const text = prompt && !continued ? prompt[1] : line;
+      commands.push(text);
+      continued = text.endsWith('\\');
+    }
+
+    e.stopImmediatePropagation(); // block the theme's handler
+    navigator.clipboard.writeText(commands.join('\n')).then(() => {
+      const old = btn.textContent;
+      btn.textContent = 'Copied!';
+      setTimeout(() => (btn.textContent = old), 1000);
+    });
+  }, true);
+</script>
+<!-- Extra syntax highlighting for bash and console blocks -->
+<script>
+  document.querySelectorAll('.chroma code[data-lang="bash"], .chroma code[data-lang="console"]')
+  .forEach((code) => {
+    const isConsole = code.dataset.lang === 'console';
+    const separator = /^(&&|\|\|?|;)$/;
+    let first = true; // next word is the command name
+
+    code.querySelectorAll('.cl').forEach((line) => {
+      if (isConsole && !line.querySelector('.gp') && first) return; // output
+
+      const walker = document.createTreeWalker(line, NodeFilter.SHOW_TEXT);
+      const nodes = [];
+      while (walker.nextNode()) nodes.push(walker.currentNode);
+
+      nodes.forEach((node) => {
+        const parent = node.parentElement;
+        if (!parent.matches('.cl')) { // already highlighted by Chroma
+          if (parent.matches('.nb')) first = false; // builtin was the command
+          if (separator.test(node.textContent.trim())) first = true;
+          return;
+        }
+
+        const parts = document.createDocumentFragment();
+        node.textContent.split(/(\s+|&&|\|\|?|;)/).forEach((word) => {
+          if (!word.trim() || word === '\\') return parts.append(word);
+          if (separator.test(word)) { first = true; return parts.append(word); }
+          const span = document.createElement('span');
+          span.className = word.startsWith('-') ? 'sh-flag' : first ? 'sh-cmd' : 'sh-arg';
+          span.textContent = word;
+          first = first && word === 'sudo';
+          parts.append(span);
+        });
+        node.replaceWith(parts);
+      });
+
+      if (!line.textContent.trimEnd().endsWith('\\')) first = true;
+    });
+  });
+  document.querySelectorAll('.chroma code[data-lang="console"] .gp').forEach((p) => {
+    if (p.textContent.trim().endsWith('#')) p.classList.add('gp-root');
+  });
+</script>

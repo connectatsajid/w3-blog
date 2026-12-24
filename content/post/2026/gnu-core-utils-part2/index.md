@@ -1,11 +1,11 @@
 ---
 draft: true
-title: "Gnu Coreutils: stat, touch, cp, mv, mkdir, cat"
+title: "GNU Coreutils: stat, touch, cp, mv, mkdir, and cat"
 imageNameKey: "gnu-core-utils-part2"
 date: "2026-12-22T15:19:09+05:00"
 description:
 author: "AbuTurab"
-image: "gnu-core-utils-part2-cover.webp"
+image: "gnu-coreutils-part2-cover.webp"
 tags: ["Coreutils Series", "Linux"]
 categories: ["SysAdmin"]
 keywords:

@@ -43,6 +43,7 @@ $ stat -f <filename>
 ```
 
 The `-f`/`--file-system` command will show file system status instead of file status.
+
 ![`stat` --- showing file system status only](gnu-core-utils-part2-3.webp)
 
 ## `touch` — Create a File or Change File Timestamps
@@ -67,12 +68,21 @@ The above run will create an empty text file named `newfile`.
 Let's suppose you want to create 5 empty text files with their names in the sequence.
 
 ```console
-touch file{1..5}.txt
-
+$ touch file{1..5}.txt
 ```
 
 It will create `file1.txt`, `file2.txt`, till `file5.txt`.
-![](gnu-core-utils-part2-4.webp)
+
+![Batch file creation successful](gnu-core-utils-part2-4.webp)
+
+To confirm which new files will be created:
+
+```console
+$ echo file{1..5}.txt
+file1.txt file2.txt file3.txt file4.txt file5.txt
+```
+
+The `echo` command will print out what files will be created without actually creating them. As `touch` itself doesn't have any native **dry run** flag, `echo` can provide a substitute dry run ability.
 
 ### Change Access Timestamps
 

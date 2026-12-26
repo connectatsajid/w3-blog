@@ -178,7 +178,7 @@ $ cp -r SOURCE/ DEST/
 
 It will copy/overwrite all the `SOURCE/` folder data inside the `DEST/SOURCE/` folder.
 
-Without `-r`/`--recursive` you will get `cp: -r not specified; omitting directory '../SOURCE'` error. The `-r` flag will overwrite any existing files at the destination with the SOURCE files.
+Without `-R`/`-r`/`--recursive` you will get `cp: -r not specified; omitting directory '../SOURCE'` error. The `-r` flag will overwrite any existing files at the destination with the SOURCE files.
 
 To only copy files of the folder which aren't already present at the destination:
 
@@ -216,9 +216,33 @@ $ cp -v file.txt file_dup.txt
 'file.txt' -> 'file_dup.txt'
 ```
 
-### Make Archival/Back up Copy
+### Make a Back up of Existing Files Instead of Overwriting
 
-To make a backup of SOURCE data preserving all permissions, ownership, timestamps(atime and mtime only) etc.:
+The `-b`/`--backup=[CONTROL]` flag provides you an option to make a backup of existing files at the destination instead of overwriting them.
+
+```console
+$ cp -vb SOURCE DEST/
+'SOURCE' -> 'DEST/SOURCE' (backup: 'DEST/SOURCE~')
+```
+
+The `-b` flag adds `~` character to existing filenames to make backup.
+
+To use `--backup=[CONTROL]`:
+
+```console
+$ cp --backup=[CONTROL] SOURCE DEST/
+```
+
+Here `[CONTROL]` can be:
+
+- `none`/`off` never make backups (even if `--backup` is given)
+- `numbered`/`t` make numbered backups
+- `existing`/`nil` numbered if numbered backup exist, simple otherwise (using `~` character)
+- `simple`/`never` always make simple backups
+
+### Make an Archival Copy
+
+To make an archival copy of SOURCE data preserving all permissions, ownership, timestamps(atime and mtime only) etc.:
 
 ```console
 $ cp -av SOURCE DEST
@@ -230,9 +254,37 @@ The `-a`/`--archive` flag copies data to the destination preserving ownership, p
 > [!NOTE]
 > Due to Kernel level limitations only modified, and last access timestamps are preserved with `-a` flag. For true archival, use `dd` or other block level copy tools on unmounted disks.
 
+## `mv` — Move(Rename) Files
+
+The `mv` command has flags similar to `cp` command, like `-i`/`--interactive` to prompt before overwriting existing files, `-v`/`--verbose` to explain what's being done. Rest most of the flags also behave similarly.
+
+### Rename Files
+
+To rename a file/folder inside the working directory(folder):
+
+```console
+$ mv -v SOURCE TARGET
+renamed 'SOURCE' -> 'TARGET'
+```
+
+### Move a File/Folder
+
+To move a file or folder:
+
+```console
+$ mv -v SOURCE DEST
+```
+
+If a nonempty folder already exists at the DEST, use `-b` flag (accepts arguments similar to [`cp` back up flag](#make-a-back-up-of-existing-files-instead-of-overwriting))
+
+> [!TIP]
+> Unlike `cp`, you cannot use `-i`/`--interactive` flag and type <kbd>n</kbd> to overwrite a folder with an existing data. Your only option is to use `-b` flag to make a backup of existing DEST folder, and copy the SOURCE. It only applies to directories/folders, files behave the same for `mv` likes of `cp`.
+
 ## References
 
 - GNU Coreutils Manual Pages `man <command>`
-- [GNU Coreutils](https://www.gnu.org/savannah-checkouts/gnu/coreutils/manual/html_node/touch-invocation.html) — `touch` Change file timestamps
+- [gnu.org](https://www.gnu.org/savannah-checkouts/gnu/coreutils/manual/html_node/touch-invocation.html) — `touch` Change file timestamps
+- [gnu.org](https://www.gnu.org/software/coreutils/manual/html_node/cp-invocation.html) — `cp`: Copy files and directories
+- [gnu.org](https://www.gnu.org/software/coreutils/manual/html_node/mv-invocation.html) — `mv`: Move (rename) files
 - [Medium](https://hopeness.medium.com/master-the-linux-touch-command-a-comprehensive-guide-61d9dc13c55) — Master the Linux `touch` Command: A Comprehensive Guide
-- [FOSSLinux](https://www.fosslinux.com/36290/13-ways-to-use-the-copy-command-in-linux-with-examples.htm) — cp Command in Linux: 13 Essential Copy Techniques (2026)
+- [FOSSLinux](https://www.fosslinux.com/36290/13-ways-to-use-the-copy-command-in-linux-with-examples.htm) — `cp` Command in Linux: 13 Essential Copy Techniques (2026)

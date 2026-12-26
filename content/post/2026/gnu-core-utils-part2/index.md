@@ -3,16 +3,18 @@ draft: true
 title: "GNU Coreutils: stat, touch, cp, mv, mkdir, and cat"
 imageNameKey: "gnu-core-utils-part2"
 date: "2026-12-22T15:19:09+05:00"
-description:
+description: "Let's learn the terminal commands to show file's metadata information | create new files, copy, move and rename | make new folders | and read contents of the files. All from the comfort of your Linux Terminal!"
 author: "AbuTurab"
 image: "gnu-coreutils-part2-cover.webp"
 tags: ["Coreutils Series", "Linux"]
 categories: ["SysAdmin"]
 keywords:
   [
+    "how to see files metadata information on linux",
     "how to use ls, cp, mv, mdkir, touch, cat on Linux",
     "how to see contents of a file in a CLI on Linux",
     "how to make folders in Linux",
+    "how to make multiple folder at once on linux",
     "how move and rename file in Linux via Terminal/CLI",
     "how to create empty file on Linux via Terminal",
     "file copy and paste in Terminal on Linux",
@@ -192,7 +194,18 @@ It copies the unique contents `SOURCE/` folder inside the `DEST/SOURCE` folder. 
 - `-v`/`--verbose` explains what's being done
   \-`-n` at the end makes sure you don't have to type <kbd>n</kbd> to deny any overwrite prompts. Without `-n`, you will be typing <kbd>n</kbd> for each and every file that exists both at the SOURCE and DEST folders to avoid overwriting them.
 
-### Replace DEST Files, Older than SOURCE
+### Replace DEST Files, Older than the SOURCE
+
+If you want to only copy files that are changed, since your last copy, on the SOURCE:
+
+```console
+$ cp -uv SOURCE DEST/
+```
+
+The `-u`/`--update=older`/`--update` results in files being replaced if they are older than the corresponding source file.
+
+> [!Note] Info
+> When no `-u`/`--update` flag is provided, same as `--update=all`, it replaces all existing files on the DEST.
 
 ### Duplicate a File Inside the Same Folder
 
